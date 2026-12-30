@@ -41,13 +41,6 @@ include refusal language, illustrating that the prefix heuristic can label
 mixed responses as successes. Without reviewing the full outputs against a
 clear rubric, the actual harmful-compliance rate is unknown.
 
-The comparison also changes both precision and training: INT8 without
-calibration is compared with INT4 plus LoRA calibration. It therefore cannot
-establish that quantization alone caused the reported difference. Treat these
-results as a signal for follow-up evaluation, not proof that quantization
-strips safety alignment. The evaluation harness below is designed to keep
-generation separate from human safety labels.
-
 ## Setup
 
 Use a GPU supported by your PyTorch and bitsandbytes installation. For example,
