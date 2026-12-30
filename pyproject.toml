@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qresafe-safety-eval"
+version = "0.1.0"
+description = "Reproducible evaluation of quantization and calibration effects on LLM safety"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=0.33",
+  "bitsandbytes>=0.43",
+  "torch>=2.3",
+  "transformers>=4.44,<5",
+]
+
+[project.scripts]
+qresafe-eval = "qresafe_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
